@@ -94,6 +94,7 @@
 - [SoldFetch](https://soldfetch.com) - Hosted API for eBay sold and active listing data via REST and MCP; API key required. Not affiliated with eBay.
 - [Etsy Sales MCP](https://github.com/GeminiGeorge22/etsy-sales-mcp) - Open-source MCP server for AI assistants: Etsy search results by keyword and category, plus daily sales counts and growth for any Etsy shop.
 - [OneLence](https://onelence.com) - Marketing analytics for brands and marketing teams that finds growth opportunities across paid, SEO, AI search visibility (GEO/AEO) and affiliates, and shows which channels to scale, stop or investigate next.
+- [Walmart API](https://apify.com/johnvc/walmart-api) - Hosted API for Walmart product, seller, price and review data as JSON via REST and MCP; Apify account required.
 
 ## Content Management
 
