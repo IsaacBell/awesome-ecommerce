@@ -45,6 +45,7 @@
 - [Shippo](https://goshippo.com) - Shipping API and dashboard for discounted labels and tracking across carriers.
 - [Easyship](https://www.easyship.com) - Global shipping platform with discounted rates and customs handling.
 - [EasyPost](https://www.easypost.com) - Shipping API for label generation, rate comparison, and tracking.
+- [LabelTrim Pro](https://labeltrim.deepfundai.com/) - Browser-local 4x6 thermal shipping label cropper and SKU pick list generator for marketplace PDF packing slips (freemium).
 
 ## Inventory Management
 
