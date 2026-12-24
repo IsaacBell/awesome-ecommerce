@@ -38,7 +38,7 @@
 - [Klarna](https://www.klarna.com) - Buy-now-pay-later payments provider popular with fashion and lifestyle brands.
 - [Paddle](https://www.paddle.com) - Merchant-of-record payment platform that handles sales tax and VAT for digital products.
 - [Lemon Squeezy](https://www.lemonsqueezy.com) - Merchant-of-record checkout for selling digital products and licenses.
-- [SwapRoute Pay](https://botshelfvampire.github.io/pay/) - Payment link, QR code and website payment button generator for accepting USDC and USDT stablecoins, paid directly to the merchant wallet.
+- [SwapRoute Pay](https://botshelfvampire.com/swaproute-pay/?lang=en) - Payment link, QR code and website payment button generator for accepting USDC and USDT stablecoins, paid directly to the merchant wallet.
 
 ## Shipping & Fulfillment
 
