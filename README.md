@@ -95,6 +95,8 @@
 - [Etsy Sales MCP](https://github.com/GeminiGeorge22/etsy-sales-mcp) - Open-source MCP server for AI assistants: Etsy search results by keyword and category, plus daily sales counts and growth for any Etsy shop.
 - [OneLence](https://onelence.com) - Marketing analytics for brands and marketing teams that finds growth opportunities across paid, SEO, AI search visibility (GEO/AEO) and affiliates, and shows which channels to scale, stop or investigate next.
 
+- [TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/) - Free US TikTok Shop fee calculator: 6% referral fee (5% fine jewelry/pre-owned) on item price plus buyer-paid shipping, creator commission, payout, profit and break-even price per sale. No sign-up.
+
 ## Content Management
 
 - [SanityCMS](https://www.sanity.io) - Headless content platform for structured product content and editorial workflows.
